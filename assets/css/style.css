@@ -1,0 +1,473 @@
+/**
+ * Template Name: Kite Beach Paddle Board Rental - v1.0
+ * Template URL: https://zohirs.com
+ * Author: Zohir
+ */
+
+/* Google Fonts Import */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+/* CSS Variables */
+:root {
+  --kbpb-primary: #1f798f;
+  --kbpb-secondary: #05b8a7;
+  --kbpb-text: #000000;
+  --kbpb-white: #ffffff;
+  --kbpb-light: #d2e4e9;
+  --kbpb-font: "Poppins", sans-serif;
+  --kbpb-shadow: 4px 4px 24px 0px rgba(0, 0, 0, 0.12);
+}
+
+/*==================================================
+  # Reset & Base
+==================================================*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*--------------------------------------------------
+  # General
+--------------------------------------------------*/
+body {
+  font-family: var(--kbpb-font);
+  color: var(--kbpb-text);
+  font-size: 16px;
+  font-weight: 500;
+  background: var(--kbpb-white);
+}
+
+a {
+  display: inline-block;
+  color: var(--kbpb-text);
+  text-decoration: none;
+  transition: all ease-in-out 0.2s;
+}
+
+a:hover {
+  color: var(--kbpb-text);
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--kbpb-font);
+  font-weight: 500;
+}
+
+button {
+  outline: none;
+}
+
+/* Container Padding */
+.container,
+.container-fluid,
+.container-lg,
+.container-md,
+.container-sm,
+.container-xl,
+.container-xxl {
+  padding-left: 32px;
+  padding-right: 32px;
+}
+
+@media (max-width: 992px) {
+  .container,
+  .container-fluid,
+  .container-lg,
+  .container-md,
+  .container-sm,
+  .container-xl,
+  .container-xxl {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+
+/*==================================================
+  # Header
+==================================================*/
+header {
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--kbpb-light);
+  background-color: var(--kbpb-white);
+}
+
+header .col-logo {
+  text-align: left;
+}
+
+header .header-logo {
+  font-size: 2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--kbpb-primary);
+  margin-bottom: 0;
+}
+
+header .header-logo img {
+  height: 60px;
+  width: auto;
+  max-width: 100%;
+}
+
+.call-contact {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  text-align: left;
+}
+
+.call-contact .contact-link {
+  display: flex;
+  align-items: center;
+  color: var(--kbpb-primary);
+}
+
+.call-contact .contact-icon {
+  font-size: 1.4rem;
+  line-height: 1em;
+  color: var(--kbpb-white);
+  background-color: var(--kbpb-primary);
+  padding: 12px;
+  height: 48px;
+  width: 48px;
+  border-radius: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--kbpb-primary);
+  margin-right: 0.75rem;
+}
+
+.call-contact .contact-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  text-align: left;
+}
+
+.call-contact .contact-text .title {
+  font-size: 1rem;
+  line-height: 1.2em;
+  margin-bottom: 0;
+  font-weight: 500;
+  color: var(--kbpb-primary);
+}
+
+.call-contact .contact-text .number {
+  font-size: 1.2rem;
+  line-height: 1.2em;
+  font-weight: 700;
+  margin-bottom: 0;
+  color: var(--kbpb-text);
+}
+
+/*==================================================
+  # Main
+==================================================*/
+main {
+  padding: 0;
+  margin: 0 auto;
+}
+
+/* Hero Section */
+.hero {
+  min-height: 800px;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--kbpb-primary);
+  background-image: url(../img/hero-image.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.hero .hero-title {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+  font-weight: 700;
+  text-align: left;
+  color: var(--kbpb-white);
+  text-shadow: var(--kbpb-shadow);
+}
+
+.hero .hero-sub-title {
+  font-size: 1.6rem;
+  margin-bottom: 2rem;
+  font-weight: 500;
+  text-align: left;
+  color: var(--kbpb-white);
+  text-shadow: var(--kbpb-shadow);
+}
+
+.hero .hero-btn {
+  margin-top: 2rem;
+  background-color: var(--kbpb-white);
+  color: var(--kbpb-secondary);
+  box-shadow: var(--kbpb-shadow);
+}
+
+/* Sections */
+section {
+  padding: 100px 0;
+}
+
+/* Section Title */
+.section-title {
+  font-size: 2.4rem;
+  margin-bottom: 2rem;
+  font-weight: 700;
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 10rem;
+  height: 0.6rem;
+  background-color: var(--kbpb-secondary);
+  position: absolute;
+  bottom: -1rem;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Override for About Section Title */
+.about .section-title::after {
+  left: 0;
+  transform: translateX(0);
+}
+
+/* Buttons */
+.btn-book {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  text-align: center;
+  font-size: 1.2rem;
+  line-height: 1em;
+  margin-top: 1rem;
+  font-weight: 500;
+  padding: 1.2rem 1.3rem;
+  gap: 0.6rem;
+  border: none;
+  border-radius: 0;
+  background: var(--kbpb-primary);
+  color: var(--kbpb-white);
+  box-shadow: var(--kbpb-shadow);
+}
+
+.btn-book i {
+  font-size: 1.5em;
+}
+
+.btn-book:hover {
+  background: var(--kbpb-secondary);
+  color: var(--kbpb-white);
+}
+
+/*==================================================
+  # Pricing Section
+==================================================*/
+.pricing {
+  background: var(--kbpb-light);
+  text-align: center;
+}
+
+.price-table {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.price-card {
+  flex: 1;
+  min-width: 280px;
+  background: var(--kbpb-white);
+  border-radius: 0;
+  padding: 1rem;
+  box-shadow: var(--kbpb-shadow);
+}
+
+.card-header {
+  background: var(--kbpb-secondary);
+  color: var(--kbpb-white);
+  padding: 1rem;
+  text-align: center;
+  margin-bottom: 0.25rem;
+  border: none;
+  border-radius: 0 !important;
+}
+
+.card-body {
+  text-align: center;
+  padding: 1rem;
+}
+
+.card-body .title {
+  font-size: 1.4rem;
+  margin-bottom: 0.25rem;
+}
+
+.card-body .subtitle {
+  font-size: 0.9rem;
+  margin-bottom: 0;
+}
+
+.card-body .price {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: var(--kbpb-secondary);
+}
+
+.card-body .currency {
+  font-size: 0.9rem;
+  margin-bottom: 0;
+}
+
+/*==================================================
+  # Booking CTA
+==================================================*/
+.booking {
+  text-align: center;
+}
+
+.booking .call-contact .contact-text {
+  text-align: center;
+}
+
+.booking .call-contact .contact-text .title {
+  font-size: 1.6rem;
+}
+
+.booking .call-contact .contact-text .number {
+  font-size: 2rem;
+}
+
+/*==================================================
+  # Footer
+==================================================*/
+footer {
+  padding: 2rem 0;
+  text-align: center;
+  color: var(--kbpb-white);
+  background: var(--kbpb-secondary);
+}
+
+footer p {
+  margin-bottom: 0;
+  font-weight: 400;
+}
+footer a {
+  color: var(--kbpb-white);
+}
+
+/*==================================================
+  # Responsive
+==================================================*/
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .hero {
+    min-height: 700px;
+  }
+
+  .hero .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .hero .hero-sub-title {
+    font-size: 1.4rem;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+  }
+
+  .btn-book {
+    font-size: 1rem;
+    padding: 1rem 1rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  header .call-contact {
+    justify-content: center;
+  }
+  .call-contact .contact-text .number {
+    font-size: 1rem;
+  }
+
+  header .col-logo,
+  header .col-contact {
+    text-align: center;
+  }
+
+  .hero {
+    min-height: 600px;
+    text-align: center;
+  }
+
+  .hero .hero-title,
+  .hero .hero-sub-title {
+    text-align: center;
+  }
+
+  .hero .hero-title {
+    font-size: 2.2rem;
+  }
+
+  .hero .hero-sub-title {
+    font-size: 1.2rem;
+  }
+
+  section {
+    padding: 60px 0;
+  }
+
+  .section-title {
+    font-size: 1.6rem;
+  }
+
+  .section-title::after {
+    width: 8rem;
+    bottom: -0.8rem;
+  }
+
+  .price-table {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .price-card {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .booking .call-contact .contact-text .title {
+    font-size: 1.4rem;
+  }
+
+  .booking .call-contact .contact-text .number {
+    font-size: 1.8rem;
+  }
+
+  .btn-book {
+    font-size: 1rem;
+    padding: 1rem 1rem;
+  }
+}
